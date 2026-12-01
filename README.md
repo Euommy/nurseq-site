@@ -5,8 +5,8 @@ A static website (no server, no build step) with 1,000+ questions, each with a r
 **Games:** Learn (instant feedback), Flashcards, Exam simulator (timed), Speed round (60 s), Survival (3 lives), Case studies, Missed questions, Bookmarks. Progress, XP, streaks and a daily goal are saved in your browser (localStorage).
 
 ## GitHub Pages
-The repository is configured to deploy through GitHub Actions on every push to `main`.
-The site will be available at `https://euommy.github.io/nurseq-site/` after the first deployment.
+The public repository deploys through GitHub Actions on every push to `main`. GitHub Pages is free for this public site.
+Live site: https://euommy.github.io/nurseq-site/
 
 To test locally run `python -m http.server 8000` in this folder and open http://localhost:8000.
 
