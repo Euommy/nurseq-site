@@ -4,10 +4,9 @@ A static website (no server, no build step) with 1,000+ questions, each with a r
 
 **Games:** Learn (instant feedback), Flashcards, Exam simulator (timed), Speed round (60 s), Survival (3 lives), Case studies, Missed questions, Bookmarks. Progress, XP, streaks and a daily goal are saved in your browser (localStorage).
 
-## Put it on GitHub Pages
-1. Create a new GitHub repository and upload everything in this folder (keep the `.nojekyll` file).
-2. In the repository go to **Settings > Pages**, set **Source** to *Deploy from a branch*, choose `main` and `/ (root)`, and save.
-3. After about a minute your site is live at `https://<your-username>.github.io/<repository-name>/`.
+## GitHub Pages
+The repository is configured to deploy through GitHub Actions on every push to `main`.
+The site will be available at `https://euommy.github.io/nurseq-site/` after the first deployment.
 
 To test locally run `python -m http.server 8000` in this folder and open http://localhost:8000.
 
